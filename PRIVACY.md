@@ -1,6 +1,6 @@
 # IntiTrack — Política de privacidad / Privacy Policy
 
-**Última actualización / Last updated: 21 de noviembre de 2026 / 21 November 2026**
+**Última actualización / Last updated: 30 de noviembre de 2026 / 30 November 2026**
 
 [Español](#español) · [English](#english)
 
@@ -12,7 +12,7 @@
 
 **Contacto de privacidad:** [intitrackapp@gmail.com](mailto:intitrackapp@gmail.com).
 
-Esta política describe IntiTrack para relojes Garmin, en sus ediciones Prueba y Completa, y su aplicación complementaria para Android. El apartado sobre Windows se aplica cuando utilizas una versión preliminar de ese complemento.
+Esta política describe IntiTrack para relojes Garmin, en sus ediciones Prueba y Completa, y sus aplicaciones complementarias para Android y Windows.
 
 IntiTrack está dirigida exclusivamente a personas de 18 años o más. Permite registrar y consultar estimaciones de actividad íntima. Los datos se procesan principalmente en tus dispositivos. No necesitas crear una cuenta de IntiTrack y no existe un servidor del desarrollador que reciba automáticamente tus sesiones.
 
@@ -44,7 +44,7 @@ Estas medidas reducen riesgos, pero no garantizan seguridad absoluta si alguien 
 
 ### 5. Transferencias, destinatarios y servicios externos
 
-Tú decides cuándo transferir, exportar o compartir sesiones. La transferencia entre el reloj y Android se realiza mediante Garmin Connect y utiliza el cifrado de vinculación de IntiTrack. El QR personal contiene información de vinculación: no lo publiques ni lo compartas con personas no autorizadas.
+Tú decides cuándo transferir, exportar o compartir sesiones. La transferencia entre el reloj y Android se realiza mediante Garmin Connect y utiliza el cifrado de vinculación de IntiTrack. El QR personal contiene información de vinculación: no lo publiques ni lo compartas con personas no autorizadas. La transferencia local a Windows por Wi-Fi se describe en el apartado 7.
 
 IntiTrack no incorpora publicidad ni analítica de uso destinada al desarrollador, no vende tus sesiones y no las utiliza automáticamente para entrenar modelos. No solicita GPS, micrófono ni acceso a contactos para sus funciones descritas. No crea una actividad FIT para subir las sesiones a Garmin Connect.
 
@@ -62,11 +62,17 @@ Las copias y exportaciones externas se conservan hasta que tú o el proveedor el
 
 Si nos contactas, conservaremos la comunicación mientras sea necesaria para atender tu consulta o reclamación y, cuando proceda, durante los plazos exigidos por obligaciones legales. Puedes solicitar su supresión. No disponemos de una copia remota de tu historial para recuperarlo o borrarlo a distancia.
 
-### 7. Complemento preliminar para Windows
+### 7. Aplicación complementaria para Windows
 
-Cuando utilices este complemento, la importación desde el reloj por USB requiere una acción tuya. Los fragmentos de transferencia se cifran y el PC conserva también los fragmentos pendientes hasta completarlos o hasta que los descartes. Las sesiones, notas, nombres y códigos se guardan cifrados para tu usuario de Windows; la clave se protege mediante DPAPI. El contador local de prueba se conserva por separado en el Registro de Windows y no se reinicia al borrar el historial desde la aplicación.
+En IntiTrack para Windows 0.2.14 puedes enviar sesiones del Garmin al PC por Wi-Fi en tu red local. Tú inicias la recepción desde «Recibir por Wi-Fi» en IntiTrack para Windows y el envío desde el reloj. El PC escucha en la dirección IP privada que seleccionas. Al cerrar la ventana de recepción, el PC deja de escuchar.
 
-Puedes borrar sesiones, borrar el historial local o descartar una recepción pendiente desde «Opciones». Las copias con contraseña y los CSV tienen las mismas características indicadas antes. Este complemento no envía automáticamente tus sesiones al desarrollador. Eliminar el ejecutable portátil no equivale a eliminar los datos y la configuración guardados para tu usuario de Windows.
+El reloj cifra el contenido de cada sesión antes de enviarlo. La app de Windows usa el código de vinculación del reloj para verificar y descifrar la sesión. Puedes introducir ese código cuando vincules el reloj por primera vez y la app lo guarda cifrado cuando se completa la importación. La dirección IP local y los datos técnicos de conexión no forman parte del contenido cifrado. Esta transferencia se realiza entre el reloj y el PC, sin pasar por un servidor del desarrollador.
+
+Las sesiones, notas, nombres personalizados y códigos de vinculación que guarda la app se almacenan cifrados para tu usuario de Windows. La clave de almacenamiento se protege mediante DPAPI de Windows. El contador local de prueba se conserva por separado en el Registro de Windows y se mantiene al borrar el historial desde la aplicación.
+
+En «Opciones» puedes borrar una sesión o el historial local. «Borrar historial local» elimina también las notas, los nombres personalizados y los códigos guardados en ese usuario de Windows. Las copias con contraseña y los CSV se describen en el apartado 4. Eliminar el ejecutable portátil por sí solo deja los datos y la configuración guardados para ese usuario de Windows.
+
+En versiones anteriores que permitían importar por USB, la importación requería una acción tuya. Esas versiones podían conservar fragmentos cifrados pendientes hasta completar la recepción o hasta que los descartaras.
 
 ### 8. Tus derechos y cambios de esta política
 
@@ -86,7 +92,7 @@ Publicaremos aquí las actualizaciones y su fecha. Un cambio en esta política n
 
 **Privacy contact:** [intitrackapp@gmail.com](mailto:intitrackapp@gmail.com).
 
-This policy covers IntiTrack for Garmin watches, including its Trial and Full editions, and the Android companion app. The Windows section applies when you use a preliminary version of that companion.
+This policy covers IntiTrack for Garmin watches, including its Trial and Full editions, and its companion apps for Android and Windows.
 
 IntiTrack is intended exclusively for people aged 18 or over. It records and displays estimates relating to intimate activity. Data is processed primarily on your devices. You do not need an IntiTrack account, and there is no developer server that automatically receives your sessions.
 
@@ -118,7 +124,7 @@ These measures reduce risks but cannot guarantee absolute security if someone co
 
 ### 5. Transfers, recipients and external services
 
-You choose when to transfer, export or share sessions. Watch-to-Android transfers use Garmin Connect and IntiTrack's pairing encryption. Your personal QR code contains pairing information: do not publish it or share it with unauthorized people.
+You choose when to transfer, export or share sessions. Watch-to-Android transfers use Garmin Connect and IntiTrack's pairing encryption. Your personal QR code contains pairing information: do not publish it or share it with unauthorized people. Local Wi-Fi transfers to Windows are described in section 7.
 
 IntiTrack does not include advertising or developer-directed usage analytics, does not sell your sessions, and does not automatically use them to train models. It does not request GPS, microphone or contacts access for the described functions. It does not create a FIT activity to upload sessions to Garmin Connect.
 
@@ -136,11 +142,17 @@ External backups and exports remain until you or your chosen provider delete the
 
 If you contact us, we retain the communication while necessary to address your question or complaint and, where applicable, for legally required periods. You may request its deletion. We do not have a remote copy of your history that we can recover or erase remotely.
 
-### 7. Preliminary Windows companion
+### 7. Windows companion app
 
-When you use this companion, importing from the watch over USB requires an action by you. Transfer fragments are encrypted, and the PC also keeps incomplete fragments until the transfer is completed or you discard them. Sessions, notes, names and codes are stored encrypted for your Windows user; the key is protected through DPAPI. The local trial counter is stored separately in the Windows Registry and is not reset by erasing history within the app.
+In IntiTrack for Windows 0.2.14, you can send sessions from your Garmin watch to your PC over Wi-Fi on your local network. You start receiving in “Receive over Wi-Fi” in IntiTrack for Windows and start sending on the watch. The PC listens on the private IP address you select. Closing the receive window stops the listener.
 
-You can delete sessions, erase local history or discard a pending transfer from “Options”. Password-protected backups and CSV files have the characteristics described above. This companion does not automatically send your sessions to the developer. Deleting the portable executable is not equivalent to deleting data and settings stored for your Windows user.
+The watch encrypts the contents of each session before sending it. The Windows app uses the watch's pairing code to verify and decrypt the session. You can enter this code when you first link the watch, and the app stores it encrypted once the import is complete. The local IP address and technical connection data are outside the encrypted session contents. The transfer goes from the watch to your PC without passing through a developer server.
+
+The app stores sessions, notes, custom names and pairing codes encrypted for your Windows user account. The storage key is protected by Windows DPAPI. The local trial counter is stored separately in the Windows Registry and is retained when you erase history in the app.
+
+In “Options”, you can delete a session or erase local history. “Erase local history” also removes notes, custom names and pairing codes stored for that Windows user. Password-protected backups and CSV exports are described in section 4. Deleting the portable executable alone leaves the data and settings stored for that Windows user.
+
+In earlier versions that supported USB imports, importing required an action from you. Those versions could keep incomplete encrypted fragments until the import finished or you discarded them.
 
 ### 8. Your rights and policy changes
 
